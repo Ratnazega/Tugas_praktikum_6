@@ -1,0 +1,159 @@
+/* ======= GAYA DASAR ======= */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #f9f9ff);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    transition: background 0.5s ease;
+}
+
+/* ======= HEADER ======= */
+header {
+    background: linear-gradient(90deg, #007BFF, #00C6FF);
+    color: white;
+    padding: 25px 0 15px 0;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efek animasi latar belakang header */
+header::before {
+    content: "";
+    position: absolute;
+    top: 0; left: -50%;
+    width: 200%; height: 100%;
+    background: linear-gradient(120deg, rgba(255,255,255,0.2), transparent, rgba(255,255,255,0.2));
+    animation: shine 5s infinite linear;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    letter-spacing: 1px;
+    font-size: 2em;
+    animation: fadeInDown 1s ease forwards;
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======= NAVIGASI ======= */
+nav {
+    margin-bottom: 10px;
+}
+
+nav a {
+    position: relative;
+    color: #fff;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 600;
+    font-size: 1em;
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Garis animasi bawah link */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    left: 0;
+    bottom: -5px;
+    background-color: #FFD700;
+    transition: all 0.4s ease;
+    border-radius: 5px;
+}
+
+/* Efek hover */
+nav a:hover {
+    color: #FFD700;
+    transform: translateY(-3px);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ======= KONTEN UTAMA ======= */
+main {
+    max-width: 850px;
+    background: #fff;
+    margin: 40px auto 100px auto;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+    animation: fadeInUp 1.2s ease;
+}
+
+main h2 {
+    color: #007BFF;
+    margin-top: 0;
+    font-weight: 700;
+    border-left: 5px solid #007BFF;
+    padding-left: 10px;
+}
+
+/* Efek muncul dari bawah */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======= FOOTER ======= */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #111;
+    color: #fff;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    font-size: 0.95em;
+    letter-spacing: 0.5px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+}
+
+/* ======= HALAMAN ABOUT (TEMA GELAP) ======= */
+body.about {
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: #fff;
+}
+
+body.about main {
+    background: #111;
+    color: #eee;
+    box-shadow: 0 6px 25px rgba(255, 255, 255, 0.1);
+}
+
+body.about main h2 {
+    color: #FFD700;
+    border-left: 5px solid #FFD700;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 600px) {
+    main {
+        padding: 25px 15px;
+        margin: 15px 10px 100px 10px;
+    }
+    header h1 {
+        font-size: 1.5em;
+    }
+    nav a {
+        margin: 0 10px;
+        font-size: 0.95em;
+    }
+}

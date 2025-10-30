@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tentang Saya - Website Routing</title>
+	<link rel="stylesheet" href="style.css">
+	<style>
+		body {
+			font-family: 'Poppins', sans-serif;
+			margin: 0;
+			padding: 0;
+			line-height: 1.6;
+			background: linear-gradient(135deg, #e3f2fd, #ffffff);
+			color: #333;
+			scroll-behavior: smooth;
+		}
+
+		header {
+			background-color: #007BFF;
+			color: white;
+			padding: 20px 0;
+			text-align: center;
+			position: sticky;
+			top: 0;
+			z-index: 100;
+			box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+		}
+
+		h1 {
+			margin: 0;
+			font-size: 1.8em;
+			letter-spacing: 1px;
+		}
+
+		nav {
+			margin-top: 10px;
+		}
+
+		nav a {
+			color: white;
+			text-decoration: none;
+			margin: 0 12px;
+			font-weight: 500;
+			transition: color 0.3s, border-bottom 0.3s;
+			padding-bottom: 4px;
+		}
+
+		nav a:hover,
+		nav a.active {
+			color: #ffeb3b;
+			border-bottom: 2px solid #ffeb3b;
+		}
+
+		main {
+			padding: 40px 8%;
+		}
+
+		h2 {
+			color: #007BFF;
+			border-left: 5px solid #007BFF;
+			padding-left: 10px;
+		}
+
+		section {
+			margin-bottom: 50px;
+			animation: fadeIn 0.7s ease;
+		}
+
+		ul {
+			list-style: circle;
+			padding-left: 20px;
+		}
+
+		a {
+			color: #007BFF;
+			text-decoration: none;
+		}
+
+		a:hover {
+			text-decoration: underline;
+		}
+
+		footer {
+			text-align: center;
+			padding: 15px;
+			background-color: #007BFF;
+			color: white;
+			position: relative;
+			bottom: 0;
+			width: 100%;
+			font-size: 0.9em;
+		}
+
+		@keyframes fadeIn {
+			from { opacity: 0; transform: translateY(10px); }
+			to { opacity: 1; transform: translateY(0); }
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<h1>Tentang Saya</h1>
+		<nav>
+			<a href="/home">Beranda</a> |
+			<a href="/about" class="active">Tentang Saya</a> |
+			<a href="/hobi">Hobi</a> |
+			<a href="/kontak">Kontak</a>
+		</nav>
+	</header>
+
+	<main>
+		<section id="profil">
+			<h2>Profil Singkat</h2>
+			<p>
+				Halo! Nama saya <strong>Agustin Ratna Dewi Zega</strong>.  
+				Saya seorang mahasiswa yang sedang belajar pengembangan web menggunakan <em>Node.js</em> dan <em>Express</em>.  
+				Website ini dibuat sebagai bagian dari latihan routing untuk menampilkan berbagai halaman yang saling terhubung.
+			</p>
+		</section>
+
+		<section>
+			<h2>Tujuan Website</h2>
+			<p>
+				Tujuan utama website ini adalah sebagai sarana latihan dalam memahami konsep dasar routing, 
+				pengelolaan file statis, dan struktur halaman web sederhana menggunakan Express.  
+				Melalui website ini, saya ingin menunjukkan pemahaman tentang bagaimana setiap halaman 
+				dapat diakses melalui path yang berbeda.
+			</p>
+		</section>
+
+		<p><a href="/home">⬅ Kembali ke Beranda</a></p>
+	</main>
+
+	<footer>
+		<p>&copy; 2025 Praktikum Pengembangan Web_Ratna💐</p>
+	</footer>
+</body>
+</html>
